@@ -1,8 +1,7 @@
 # Silicon Frontiers
 
 **Exploring the Frontiers of Semiconductor Engineering**  
-A technical publication by **Suresh Kumar**  
-Independent Semiconductor Engineering Writer
+A technical publication by **KUSUMURU SURESH KUMAR**
 
 ## Official Issue 01
 **BEYOND THE MODEL: BUILDING INTELLIGENT HARDWARE**  
@@ -15,7 +14,7 @@ Independent Semiconductor Engineering Writer
 - `Silicon_Frontiers_Issue_01.pdf` — downloadable journal edition
 - `Silicon_Frontiers_Issue_01_Beyond_the_Model.docx` — editable Word master
 - `styles.css` — responsive website theme
-- `assets/` — cover and publication artwork
+- `assets/` — brand identity board, launch concept and Issue 01 cover
 - `DEPLOYMENT.md` — GitHub Pages deployment instructions
 - `LAUNCH_ANNOUNCEMENT.md` — launch copy
 
@@ -27,7 +26,7 @@ Open `index.html` in a browser. No build tools or package installation are requi
 2. Upload the contents of this folder to the repository root.
 3. Open Settings → Pages.
 4. Choose Deploy from a branch, select `main` and `/ (root)`, then Save.
-5. Wait for the deployment to complete. Expected URL: `https://suresh-vlsi.github.io/silicon-frontiers/`.
+5. Wait for deployment to complete. Website: `https://suresh-vlsi.github.io/silicon-frontiers/`.
 
 ## Editorial workflow
 Research → Draft → Technical validation → Editorial review → Publish web + PDF → Distribute → Corrections.

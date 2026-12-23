@@ -2,29 +2,27 @@
 
 ## LinkedIn post
 
-I'm launching **Silicon Frontiers**, an independent technical publication exploring the frontiers of semiconductor engineering.
-
-The publication will cover VLSI design and verification, semiconductor devices, AI hardware, physical design and EDA, high-speed interconnects, chiplets, and computer architecture.
+I'm launching **Silicon Frontiers**, a technical publication exploring semiconductor engineering, VLSI, AI hardware, EDA and next-generation computing.
 
 The first issue is:
 
-**The Interconnect Bottleneck: Why Moving Data Between Chips Is Becoming a Critical Challenge**
+**BEYOND THE MODEL: BUILDING INTELLIGENT HARDWARE**  
+*From INT8 Quantization to Custom RTL-Based AI Acceleration*
 
-The goal is simple: publish clear, technically grounded articles that connect device-level concepts, circuit design and system architecture. Each issue will combine engineering explanations, diagrams, references and practical perspectives.
+This edition explores the journey from neural-network models to efficient hardware: quantization, convolution dataflow, accelerator architecture, SystemVerilog RTL, verification and responsible performance evaluation.
 
-Read the first issue and explore the publication:  
-[ADD YOUR LIVE GITHUB PAGES URL]
+Read Issue 01:  
+https://suresh-vlsi.github.io/silicon-frontiers/
 
-— Suresh Kumar  
-Independent Semiconductor Engineering Writer  
+— **KUSUMURU SURESH KUMAR**  
 Founder & Editor, Silicon Frontiers
 
-#Semiconductors #VLSI #Chiplets #ComputerArchitecture #AIHardware #SiliconFrontiers
+#SiliconFrontiers #SemiconductorEngineering #VLSI #AIHardware #SystemVerilog #EdgeAI
 
 ## Short announcement
 
-Introducing Silicon Frontiers — an independent publication on semiconductor engineering, VLSI, AI hardware and next-generation computing. Issue 01 explores why interconnects are becoming a critical system-level challenge.
+Introducing Silicon Frontiers — a technical publication on semiconductor engineering, VLSI, AI hardware and next-generation computing. Issue 01 explores the path from INT8 quantization to custom RTL-based AI acceleration.
 
 ## Newsletter welcome message
 
-Welcome to Silicon Frontiers. Expect thoughtful, technically grounded articles on semiconductor devices, VLSI, AI hardware, EDA, interconnects and computer architecture. New journal editions will be released periodically, with shorter articles between issues.
+Welcome to Silicon Frontiers. Expect technically grounded articles on semiconductor devices, VLSI, AI hardware, EDA, interconnects and computer architecture. New journal editions will be released periodically, with shorter articles between issues.
